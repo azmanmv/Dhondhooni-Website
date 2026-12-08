@@ -117,20 +117,32 @@ export default function Campuses() {
                   We are excited to share that Gulzar Campus (Hulhumalé Phase 2) will open in January 2027, offering a thoughtfully designed environment for early learning. Admission for 2027 is open for <span className="bg-red-600 text-white font-bold px-2 py-0.5 rounded">UKG Only</span>, while LKG, Nursery, and BN - admission is ongoing for waitlisted applicants ONLY.
                 </p>
 
-                {/* Waitlist Notice Box */}
-                <div className="bg-primary-800/70 rounded-2xl p-6 border border-primary-700/80 mb-6 backdrop-blur-sm">
-                  <h4 className="font-bold text-amber-300 text-lg mb-2 flex items-center gap-2">
-                    <Phone className="w-5 h-5" /> Join the Waitlist
-                  </h4>
-                  <p className="text-primary-100 text-base mb-4 leading-relaxed">
-                    If you are interested in enrolling your child, please contact <strong className="text-white font-bold underline decoration-amber-400 decoration-2">7960669</strong> to get waitlisted.
-                  </p>
-                  <a 
-                    href="tel:7960669" 
-                    className="inline-flex items-center gap-2 px-5 py-2.5 bg-amber-400 hover:bg-amber-300 text-primary-900 font-bold rounded-xl transition-all shadow-md"
-                  >
-                    <Phone className="w-4 h-4" /> Call 796-0669
-                  </a>
+                <div className="space-y-4 mb-8">
+                  <div className="flex gap-4">
+                    <div className="shrink-0 w-10 h-10 rounded-full bg-primary-800 flex items-center justify-center">
+                      <MapPin className="w-5 h-5 text-amber-400" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-white">Address</h4>
+                      <p className="text-primary-100">
+                        Lot 20329, Nirolhu Magu,<br />
+                        Hulhumalé Phase 2,<br />
+                        Maldives
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex gap-4">
+                    <div className="shrink-0 w-10 h-10 rounded-full bg-primary-800 flex items-center justify-center">
+                      <Phone className="w-5 h-5 text-amber-400" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-white">Contact</h4>
+                      <a href="tel:+9607960669" className="text-amber-300 hover:text-white font-semibold transition-colors">
+                        +960 796-0669
+                      </a>
+                    </div>
+                  </div>
                 </div>
               </div>
 
@@ -141,7 +153,7 @@ export default function Campuses() {
                     <MapPin className="w-4 h-4 text-amber-400" /> Gulzar Campus (Hulhumalé Phase 2) Location
                   </span>
                   <a 
-                    href="https://maps.app.goo.gl/VJtqfzJhsyNzzgySA" 
+                    href="https://maps.app.goo.gl/6rZkGtFE9kcGFW9H8" 
                     target="_blank" 
                     rel="noopener noreferrer" 
                     className="text-xs text-amber-300 hover:text-white flex items-center gap-1 font-semibold transition-colors underline underline-offset-2"
@@ -151,7 +163,7 @@ export default function Campuses() {
                 </div>
                 <div className="bg-primary-950 rounded-2xl h-48 w-full border border-primary-700 overflow-hidden relative shadow-inner">
                   <iframe 
-                    src="https://maps.google.com/maps?q=4.225,73.548&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                    src="https://maps.google.com/maps?q=4.2294222,73.5485947&t=&z=17&ie=UTF8&iwloc=&output=embed" 
                     width="100%" 
                     height="100%" 
                     style={{ border: 0 }} 
