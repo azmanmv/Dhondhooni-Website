@@ -33,59 +33,76 @@ export default function Campuses() {
                 Main Campus
               </div>
             </div>
-            <div className="p-8 flex-grow">
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">Malé Campus</h2>
-              
-              <div className="space-y-4 mb-8">
-                <div className="flex gap-4">
-                  <div className="shrink-0 w-10 h-10 rounded-full bg-primary-50 flex items-center justify-center">
-                    <MapPin className="w-5 h-5 text-primary-600" />
-                  </div>
-                  <div>
-                    <h4 className="font-bold text-gray-900">Address</h4>
-                    <p className="text-gray-600">Ma. Shaheen, Buruzu Magu,<br />Malé, Maldives</p>
-                  </div>
-                </div>
+            <div className="p-8 flex-grow flex flex-col justify-between">
+              <div>
+                <h2 className="text-2xl font-bold text-gray-900 mb-6">Bageecha Campus (Malé)</h2>
                 
-                <div className="flex gap-4">
-                  <div className="shrink-0 w-10 h-10 rounded-full bg-primary-50 flex items-center justify-center">
-                    <Clock className="w-5 h-5 text-primary-600" />
+                <div className="space-y-4 mb-8">
+                  <div className="flex gap-4">
+                    <div className="shrink-0 w-10 h-10 rounded-full bg-primary-50 flex items-center justify-center">
+                      <MapPin className="w-5 h-5 text-primary-600" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-gray-900">Address</h4>
+                      <p className="text-gray-600">Ma. Shaheen, Buruzu Magu,<br />Malé, Maldives</p>
+                    </div>
                   </div>
-                  <div>
-                    <h4 className="font-bold text-gray-900">Operating & Office Hours</h4>
-                    <p className="text-gray-600">
-                      <span className="font-semibold text-gray-800">School Hours:</span> Sunday – Thursday: 6:55 AM – 6:00 PM<br />
-                      <span className="font-semibold text-gray-800">Admin Office:</span> Sunday – Thursday: 8:00 AM – 4:00 PM<br />
-                      <span className="text-sm text-gray-500">Closed on weekends and public holidays</span>
-                    </p>
+                  
+                  <div className="flex gap-4">
+                    <div className="shrink-0 w-10 h-10 rounded-full bg-primary-50 flex items-center justify-center">
+                      <Clock className="w-5 h-5 text-primary-600" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-gray-900">Operating & Office Hours</h4>
+                      <p className="text-gray-600">
+                        <span className="font-semibold text-gray-800">School Hours:</span> Sunday – Thursday: 6:55 AM – 6:00 PM<br />
+                        <span className="font-semibold text-gray-800">Admin Office:</span> Sunday – Thursday: 8:00 AM – 4:00 PM<br />
+                        <span className="text-sm text-gray-500">Closed on weekends and public holidays</span>
+                      </p>
+                    </div>
                   </div>
-                </div>
 
-                <div className="flex gap-4">
-                  <div className="shrink-0 w-10 h-10 rounded-full bg-primary-50 flex items-center justify-center">
-                    <Phone className="w-5 h-5 text-primary-600" />
-                  </div>
-                  <div>
-                    <h4 className="font-bold text-gray-900">Contact</h4>
-                    <a href="tel:+9607960669" className="text-primary-600 hover:text-primary-700 font-semibold">
-                      +960 796-0669
-                    </a>
+                  <div className="flex gap-4">
+                    <div className="shrink-0 w-10 h-10 rounded-full bg-primary-50 flex items-center justify-center">
+                      <Phone className="w-5 h-5 text-primary-600" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-gray-900">Contact</h4>
+                      <a href="tel:+9607960669" className="text-primary-600 hover:text-primary-700 font-semibold">
+                        +960 796-0669
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
 
-              {/* Map Embed */}
-              <div className="bg-gray-100 rounded-2xl h-64 w-full border border-gray-200 overflow-hidden relative shadow-inner">
-                <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.300647182283!2d73.50800041426462!3d4.175402096996384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b3f7ebe75883ea5%3A0x673ed1a007b8979c!2sDhondhooni%20Little%20Learners%20Preschool!5e0!3m2!1sen!2smv!4v1707567891234!5m2!1sen!2smv" 
-                  width="100%" 
-                  height="100%" 
-                  style={{ border: 0 }} 
-                  allowFullScreen={true} 
-                  loading="lazy" 
-                  referrerPolicy="no-referrer-when-downgrade"
-                  title="Dhondhooni Little Learners Male Campus Map"
-                ></iframe>
+              {/* Location Google Maps */}
+              <div>
+                <div className="flex items-center justify-between mb-3">
+                  <span className="text-sm font-bold text-gray-700 flex items-center gap-1.5">
+                    <MapPin className="w-4 h-4 text-primary-600" /> Bageecha Campus (Malé) Location
+                  </span>
+                  <a 
+                    href="https://maps.app.goo.gl/EsbUJ9tXuKLSP7NF9" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="text-xs text-primary-600 hover:text-primary-800 flex items-center gap-1 font-semibold transition-colors underline underline-offset-2"
+                  >
+                    Open in Google Maps <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                </div>
+                <div className="bg-gray-100 rounded-2xl h-48 w-full border border-gray-200 overflow-hidden relative shadow-inner">
+                  <iframe 
+                    src="https://maps.google.com/maps?q=4.1721452,73.5091937&t=&z=17&ie=UTF8&iwloc=&output=embed" 
+                    width="100%" 
+                    height="100%" 
+                    style={{ border: 0 }} 
+                    allowFullScreen={true} 
+                    loading="lazy" 
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title="Dhondhooni Bageecha Campus (Malé) Map"
+                  ></iframe>
+                </div>
               </div>
             </div>
           </div>
