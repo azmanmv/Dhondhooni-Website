@@ -129,12 +129,12 @@ export default function Admissions() {
             </p>
             
             <a 
-              href="https://dllapply.com" 
+              href="https://admission.dhondhooni.edu.mv" 
               target="_blank"
               rel="noopener noreferrer"
               className="group bg-white text-primary-900 px-8 py-5 rounded-2xl font-bold text-xl hover:bg-primary-50 transition-all shadow-xl hover:shadow-2xl flex items-center justify-between"
             >
-              <span>Go to dllapply.com</span>
+              <span>Go to admission.dhondhooni.edu.mv</span>
               <div className="w-10 h-10 rounded-full bg-primary-100 flex items-center justify-center group-hover:scale-110 transition-transform">
                 <ArrowRight className="w-5 h-5 text-primary-700" />
               </div>

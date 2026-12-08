@@ -26,7 +26,7 @@ export default function Layout() {
           <span className="opacity-50 mx-6">|</span>
           <span className="bg-red-500 text-white px-3 py-0.5 rounded-full font-bold shadow-sm">ADMISSION FOR 2027 NOW OPEN FOR BAGEECHA CAMPUS (MALE')</span>
           <span className="opacity-50 mx-6">|</span>
-          <span>Hulhumalé Phase 2 Campus Opening insha Allah January 2027</span>
+          <span>Gulzar Campus (Hulhumalé Phase 2) Opening insha Allah January 2027 — Admission Open for UKG Only</span>
           <span className="opacity-50 mx-6">|</span>
           <span>JOB OPENINGS: Admin Assistants, Assistant Teachers and Support Staff</span>
         </div>

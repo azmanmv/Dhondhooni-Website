@@ -99,7 +99,7 @@ export default function Campuses() {
             <div className="h-64 relative bg-primary-950">
               <img 
                 src="./hulhumale1.jpg" 
-                alt="Hulhumalé Phase 2 Campus Concept" 
+                alt="Gulzar Campus (Hulhumalé Phase 2) Concept" 
                 className="w-full h-full object-cover"
                 onError={(e) => {
                   e.currentTarget.src = hulhumaleCampusImg;
@@ -112,9 +112,9 @@ export default function Campuses() {
             
             <div className="p-8 flex-grow relative z-10 flex flex-col justify-between">
               <div>
-                <h2 className="text-2xl font-bold text-white mb-4">Hulhumalé Phase 2 Campus</h2>
+                <h2 className="text-2xl font-bold text-white mb-4">Gulzar Campus (Hulhumalé Phase 2)</h2>
                 <p className="text-primary-100 mb-6 leading-relaxed">
-                  We are excited to share that our Campus at Hulhumalé Phase 2 will open in January 2027, offering a thoughtfully designed environment for early learning.
+                  We are excited to share that Gulzar Campus (Hulhumalé Phase 2) will open in January 2027, offering a thoughtfully designed environment for early learning. Admission for 2027 is open for <span className="bg-red-600 text-white font-bold px-2 py-0.5 rounded">UKG Only</span>, while LKG, Nursery, and BN - admission is ongoing for waitlisted applicants ONLY.
                 </p>
 
                 {/* Waitlist Notice Box */}
@@ -138,7 +138,7 @@ export default function Campuses() {
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <span className="text-sm font-bold text-primary-200 flex items-center gap-1.5">
-                    <MapPin className="w-4 h-4 text-amber-400" /> Hulhumalé Phase 2 Location
+                    <MapPin className="w-4 h-4 text-amber-400" /> Gulzar Campus (Hulhumalé Phase 2) Location
                   </span>
                   <a 
                     href="https://maps.app.goo.gl/VJtqfzJhsyNzzgySA" 
@@ -158,7 +158,7 @@ export default function Campuses() {
                     allowFullScreen={true} 
                     loading="lazy" 
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Dhondhooni Hulhumale Phase 2 Campus Map"
+                    title="Dhondhooni Gulzar Campus (Hulhumalé Phase 2) Map"
                   ></iframe>
                 </div>
               </div>

@@ -130,7 +130,7 @@ export default function Home() {
               Explore Programs <ArrowRight className="w-6 h-6" />
             </Link>
             <a 
-              href="https://dllapply.com" 
+              href="https://admission.dhondhooni.edu.mv" 
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-4 bg-amber-400 text-primary-900 rounded-full font-black text-xl hover:bg-amber-300 hover:scale-105 transition-all shadow-xl flex items-center justify-center gap-2 border-b-4 border-amber-500 active:border-b-0 active:mt-1"
@@ -197,7 +197,7 @@ export default function Home() {
                 <span className="inline-block px-4 py-2 bg-pink-500 text-white font-bold rounded-full text-sm mb-4 transform -rotate-2">NEW ADVENTURE</span>
                 <h2 className="text-4xl lg:text-5xl font-black mb-6 text-white leading-tight">Expanding to <br/>Hulhumalé</h2>
                 <p className="text-primary-100 text-xl mb-10 max-w-xl font-medium leading-relaxed">
-                  We are excited to share that our Campus at Hulhumalé Phase 2 will open in January 2027, offering a thoughtfully designed environment for early learning.
+                  We are excited to share that Gulzar Campus (Hulhumalé Phase 2) will open in January 2027, offering a thoughtfully designed environment for early learning.
                 </p>
                 <Link to="/campuses" className="inline-flex items-center justify-center px-8 py-4 bg-amber-400 text-primary-900 rounded-full font-black text-lg hover:bg-amber-300 hover:scale-105 transition-all shadow-lg">
                   Learn More

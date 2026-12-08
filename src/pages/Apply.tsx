@@ -26,8 +26,8 @@ export default function Apply() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
             {/* 2027 Admissions (Male' Campus) */}
             <div className="flex flex-col items-center p-8 bg-purple-50 rounded-2xl shadow-sm border border-purple-100 hover:shadow-md transition-shadow">
-              <div className="bg-purple-100 text-purple-800 text-xs font-bold px-3 py-1 rounded-full mb-4">
-                UPCOMING
+              <div className="bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full mb-4 tracking-wide uppercase">
+                ADMISSION OPEN
               </div>
               <h3 className="text-xl font-bold text-purple-900 mb-1">Admission for 2027</h3>
               <h4 className="text-md font-semibold text-purple-800 mb-2">Bageecha Campus (Malé)</h4>
@@ -35,7 +35,7 @@ export default function Apply() {
                 To enroll your child for the academic year starting January 2027.<br />
                 <span className="font-dhivehi mt-1 block">ޖަނަވަރީ 2027 ގައި ފެށޭ ތައުލީމީ އަހަރު ސްކޫލަށް ވެއްދުމަށް</span>
               </p>
-              <a href="https://forms.gle/Q38xy28qFzVLZuQU6" target="_blank" rel="noopener noreferrer" className="block transform hover:-translate-y-1 hover:shadow-xl transition-all duration-300 w-full max-w-[280px] mt-auto">
+              <a href="https://admission.dhondhooni.edu.mv" target="_blank" rel="noopener noreferrer" className="block transform hover:-translate-y-1 hover:shadow-xl transition-all duration-300 w-full max-w-[280px] mt-auto">
                 <div className="relative bg-[#633F83] rounded-2xl shadow-lg pt-10 pb-5 px-4 flex flex-col items-center">
                   <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#f43f5e] text-white px-4 py-1.5 rounded-lg shadow-md w-[90%] text-center border-b-4 border-[#e11d48] z-10">
                     <div className="text-[10px] font-bold tracking-widest uppercase opacity-90">Academic Year</div>
@@ -47,26 +47,33 @@ export default function Apply() {
               </a>
             </div>
 
-            {/* 2027 Admissions (Hulhumalé Campus) */}
+            {/* 2027 Admissions (Gulzar Campus - Hulhumalé Phase 2) */}
             <div className="flex flex-col items-center p-8 bg-indigo-50 rounded-2xl shadow-sm border border-indigo-100 hover:shadow-md transition-shadow">
-              <div className="bg-indigo-100 text-indigo-800 text-xs font-bold px-3 py-1 rounded-full mb-4">
-                COMING SOON
+              <div className="bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full mb-4 tracking-wide uppercase">
+                ADMISSION OPEN
               </div>
               <h3 className="text-xl font-bold text-indigo-900 mb-1">Admission for 2027</h3>
-              <h4 className="text-md font-semibold text-indigo-800 mb-2">Hulhumalé Campus</h4>
-              <p className="text-sm text-center text-indigo-700 mb-6">
-                Admission will open once registration is complete, Insha Allah in November 2026.
-              </p>
-              <div className="block w-full max-w-[280px] opacity-70 grayscale cursor-not-allowed mt-auto">
+              <h4 className="text-md font-semibold text-indigo-800 mb-3 text-center">Gulzar Campus (Hulhumalé Phase 2)</h4>
+              <div className="text-sm text-center text-indigo-800 mb-6 space-y-2.5">
+                <p className="font-semibold flex flex-wrap items-center justify-center gap-1.5">
+                  <span>Admission Open for</span>
+                  <span className="bg-red-600 text-white font-extrabold px-2.5 py-0.5 rounded-md shadow-sm">UKG Only</span>
+                </p>
+                <p className="text-indigo-700 leading-relaxed">
+                  LKG, Nursery, and BN - admission is ongoing for waitlisted applicants ONLY
+                </p>
+                <span className="font-dhivehi mt-1 block text-indigo-700" dir="rtl">ޖަނަވަރީ 2027 ގައި ފެށޭ ތައުލީމީ އަހަރު ސްކޫލަށް ވެއްދުމަށް</span>
+              </div>
+              <a href="https://admission.dhondhooni.edu.mv" target="_blank" rel="noopener noreferrer" className="block transform hover:-translate-y-1 hover:shadow-xl transition-all duration-300 w-full max-w-[280px] mt-auto">
                 <div className="relative bg-[#633F83] rounded-2xl shadow-lg pt-10 pb-5 px-4 flex flex-col items-center">
-                  <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-gray-500 text-white px-4 py-1.5 rounded-lg shadow-md w-[90%] text-center border-b-4 border-gray-700 z-10">
+                  <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#f43f5e] text-white px-4 py-1.5 rounded-lg shadow-md w-[90%] text-center border-b-4 border-[#e11d48] z-10">
                     <div className="text-[10px] font-bold tracking-widest uppercase opacity-90">Academic Year</div>
                     <div className="text-2xl font-extrabold tracking-wider leading-tight">2027</div>
                   </div>
                   <div className="text-white text-2xl font-dhivehi mb-1 mt-2 text-center" dir="rtl">ސްކޫލަށް ވަނުމަށް އެދޭ ފޯމު</div>
-                  <div className="text-white font-bold text-[1.1rem] text-center tracking-wide">School Application Form</div>
+                  <div className="text-white font-bold text-[1.1rem] text-center tracking-wide flex items-center gap-2">School Application <ExternalLink className="w-4 h-4" /></div>
                 </div>
-              </div>
+              </a>
             </div>
 
             {/* 2026 Admissions (Closed) */}
