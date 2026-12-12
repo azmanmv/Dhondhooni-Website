@@ -131,7 +131,7 @@ export default function Campuses() {
               <div>
                 <h2 className="text-2xl font-bold text-white mb-4">Gulzar Campus (Hulhumalé Phase 2)</h2>
                 <p className="text-primary-100 mb-6 leading-relaxed">
-                  We are excited to share that Gulzar Campus (Hulhumalé Phase 2) will open in January 2027, offering a thoughtfully designed environment for early learning. Admission for 2027 is open for <span className="bg-red-600 text-white font-bold px-2 py-0.5 rounded">UKG Only</span>, while LKG, Nursery, and BN - admission is ongoing for waitlisted applicants ONLY.
+                  We are excited to share that Gulzar Campus (Hulhumalé Phase 2) will open in January 2027, offering a thoughtfully designed environment for early learning. Admission for 2027 is open for <span className="bg-red-600 text-white font-bold px-2 py-0.5 rounded">LKG &amp; UKG</span>.
                 </p>
 
                 <div className="space-y-4 mb-8">
