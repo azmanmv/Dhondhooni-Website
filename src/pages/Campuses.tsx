@@ -56,6 +56,7 @@ export default function Campuses() {
                       <h4 className="font-bold text-gray-900">Operating & Office Hours</h4>
                       <p className="text-gray-600">
                         <span className="font-semibold text-gray-800">School Hours:</span> Sunday – Thursday: 6:55 AM – 6:00 PM<br />
+                        <span className="font-semibold text-gray-800">Playgroup (PG):</span> 4:15 PM - 5:45 PM<br />
                         <span className="font-semibold text-gray-800">Admin Office:</span> Sunday – Thursday: 8:00 AM – 4:00 PM<br />
                         <span className="text-sm text-gray-500">Closed on weekends and public holidays</span>
                       </p>
@@ -145,6 +146,18 @@ export default function Campuses() {
                         Lot 20329, Nirolhu Magu,<br />
                         Hulhumalé Phase 2,<br />
                         Maldives
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex gap-4">
+                    <div className="shrink-0 w-10 h-10 rounded-full bg-primary-800 flex items-center justify-center">
+                      <Clock className="w-5 h-5 text-amber-400" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-white">Playgroup Hours</h4>
+                      <p className="text-primary-100">
+                        <span className="font-semibold text-white">Playgroup (PG):</span> 8:00 AM - 9:45 AM
                       </p>
                     </div>
                   </div>

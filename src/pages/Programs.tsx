@@ -2,10 +2,13 @@ import { CheckCircle2 } from 'lucide-react';
 
 const programs = [
   {
-    id: 'ps',
-    name: 'Play School (PS)',
+    id: 'pg',
+    name: 'Playgroup (PG)',
     age: '18 Months',
-    time: '4:15 PM - 5:45 PM',
+    campusTimes: [
+      { campus: 'Gulzar Campus (Hulhumalé Phase 2)', time: '8:00 AM - 9:45 AM' },
+      { campus: 'Bageecha Campus (Malé)', time: '4:15 PM - 5:45 PM' }
+    ],
     color: 'bg-rose-50 border-rose-100 text-rose-900',
     iconColor: 'bg-rose-100 text-rose-600',
     description: 'Early sensory exploration, unstructured play, and basic socialization.',
@@ -107,8 +110,19 @@ export default function Programs() {
                     {program.description}
                   </p>
                   <div className="bg-slate-50/60 rounded-2xl p-5 backdrop-blur-sm border-2 border-white">
-                    <p className="text-sm font-black uppercase tracking-wider opacity-70 mb-1">Session Times</p>
-                    <p className="font-black text-xl">{program.time}</p>
+                    <p className="text-sm font-black uppercase tracking-wider opacity-70 mb-2">Session Times</p>
+                    {program.campusTimes ? (
+                      <div className="space-y-2.5">
+                        {program.campusTimes.map((entry) => (
+                          <div key={entry.campus}>
+                            <p className="text-xs font-bold opacity-80 leading-snug">{entry.campus}</p>
+                            <p className="font-black text-lg leading-tight">{entry.time}</p>
+                          </div>
+                        ))}
+                      </div>
+                    ) : (
+                      <p className="font-black text-xl">{program.time}</p>
+                    )}
                   </div>
                 </div>
 

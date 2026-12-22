@@ -24,7 +24,7 @@ export default function Admissions() {
       ageAtCutoff--;
     }
 
-    // Play School uses 18 months at time of admission (Jan 2027)
+    // Playgroup uses 18 months at time of admission (Jan 2027)
     let ageInMonthsAtAdmission = (admissionDate.getFullYear() - dobDate.getFullYear()) * 12 + (admissionDate.getMonth() - dobDate.getMonth());
     if (admissionDate.getDate() < dobDate.getDate()) {
       ageInMonthsAtAdmission--;
@@ -41,9 +41,9 @@ export default function Admissions() {
     } else if (ageAtCutoff === 2) {
       result = { text: 'Eligible Program:', color: 'text-primary-700', program: 'Baby Nursery (BN)' };
     } else if (ageInMonthsAtAdmission >= 18 && ageAtCutoff < 2) {
-      result = { text: 'Eligible Program:', color: 'text-primary-700', program: 'Play School (PS)' };
+      result = { text: 'Eligible Program:', color: 'text-primary-700', program: 'Playgroup (PG)' };
     } else if (ageInMonthsAtAdmission < 18) {
-      result = { text: 'Child is under entry age (18 months) for Play School. Check back for upcoming intakes.', color: 'text-amber-600', program: null };
+      result = { text: 'Child is under entry age (18 months) for Playgroup. Check back for upcoming intakes.', color: 'text-amber-600', program: null };
     } else {
       result = { text: 'Child exceeds preschool age. Eligible for Primary School entry.', color: 'text-blue-600', program: null };
     }
@@ -179,8 +179,19 @@ export default function Admissions() {
                 </thead>
                 <tbody className="divide-y divide-gray-100">
                   <tr className="hover:bg-gray-50 transition-colors">
-                    <td className="py-5 px-6 font-bold text-gray-900">Play School (PS)</td>
-                    <td className="py-5 px-6 text-gray-600 font-medium">4:15 PM - 5:45 PM</td>
+                    <td className="py-5 px-6 font-bold text-gray-900">Playgroup (PG)</td>
+                    <td className="py-5 px-6 text-gray-600 font-medium">
+                      <div className="space-y-1.5">
+                        <div>
+                          <span className="block text-xs font-semibold text-gray-500">Gulzar Campus (Hulhumalé Phase 2)</span>
+                          <span className="text-gray-800 font-semibold">8:00 AM - 9:45 AM</span>
+                        </div>
+                        <div>
+                          <span className="block text-xs font-semibold text-gray-500">Bageecha Campus (Malé)</span>
+                          <span className="text-gray-800 font-semibold">4:15 PM - 5:45 PM</span>
+                        </div>
+                      </div>
+                    </td>
                     <td className="py-5 px-6 text-gray-900 font-semibold">MVR 2,000</td>
                   </tr>
                   <tr className="hover:bg-gray-50 transition-colors">
